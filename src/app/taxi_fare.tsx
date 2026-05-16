@@ -77,13 +77,13 @@ export default function TaxiFareScreen() {
     <ScrollView style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
-        <Text style={styles.headerText}>Taxi Fare</Text>
+        <Text style={[styles.headerText, { fontSize: 25 }]}>Taxi Fare</Text>
       </View>
 
       <View style={styles.body}>
         {/* รูปแท็กซี่ */}
         <Image 
-          source={{ uri: 'https://cdn-icons-png.flaticon.com/512/1048/1048314.png' }} 
+          source={require('@/assets/taxi.png')} 
           style={styles.logo} 
           resizeMode="contain"
         />

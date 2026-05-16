@@ -19,7 +19,8 @@ export default function IndexScreen({navigation}: any) {
         
         <Image 
           source={require('@/assets/taxi.png')} 
-          style={styles.logo} 
+          //ปรับขนาดรูปให้เหมาะสมกับรูป
+          style={[styles.logo, { width: 150, height: 150 }]} 
           resizeMode="contain"
         />
         <Text style={styles.title}>Taxi Fare Calculator</Text>
